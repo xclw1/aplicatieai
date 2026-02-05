@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔥 ViraloMeter — Transformă-ți vibe-ul în trend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+
+  <main class="app">
+    <header class="hero card">
+      <p class="badge">🚀 Ready to go viral?</p>
+      <h1>ViraloMeter</h1>
+      <p class="subtitle">Spune-mi cum te simți acum, iar eu îți dau provocarea virală perfectă + un scor de shareability.</p>
+    </header>
+
+    <section class="card controls">
+      <label for="mood">Alege vibe-ul tău de azi:</label>
+      <select id="mood" aria-label="Alege vibe-ul tău">
+        <option value="chaotic">😈 Chaotic energy</option>
+        <option value="happy">😄 Happy mode</option>
+        <option value="romantic">💘 Romantic drama</option>
+        <option value="focused">🧠 Focus mode</option>
+        <option value="mysterious">🕶️ Mysterious aura</option>
+      </select>
+
+      <button id="generateBtn" class="btn primary">Generează ideea virală</button>
+    </section>
+
+    <section id="result" class="card result" aria-live="polite">
+      <p class="placeholder">Apasă pe buton și primești provocarea zilei ✨</p>
+    </section>
+
+    <section class="card streak">
+      <h2>🔥 Streak-ul tău</h2>
+      <div class="streak-grid">
+        <div>
+          <p class="label">Provocări completate</p>
+          <p id="completed" class="value">0</p>
+        </div>
+        <div>
+          <p class="label">Best Viral Score</p>
+          <p id="bestScore" class="value">0</p>
+        </div>
+      </div>
+      <button id="completeBtn" class="btn secondary" disabled>Marchează ca făcut ✅</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fă ceva memorabil azi. Postează, etichetează prietenii și creează valuri 🌊</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
